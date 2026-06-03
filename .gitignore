@@ -1,0 +1,31 @@
+# Environment secrets — NEVER commit these
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Node
+node_modules/
+dist/
+.next/
+.nuxt/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Docker volumes
+mongo_data/
+
+# OS
+.DS_Store
+Thumbs.db
