@@ -39,7 +39,7 @@ async def scan_prompt(payload: ScanRequest, request: Request):
             "risk_score": len(fw_result["hits"]) * 20,
             "classification": "malicious" if fw_result["blocked"] else "safe",
             "attack_vectors": [h["label"] for h in fw_result["hits"]],
-            "explanation": f"AI analysis unavailable ({str(e)[:80)}). Regex firewall result used.",
+            "explanation": f"AI analysis unavailable ({str(e)[:80]}). Regex firewall result used.",
             "recommendation": "block" if fw_result["blocked"] else "allow",
         }
 
